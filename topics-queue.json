@@ -210,7 +210,7 @@
       "city": "Los Angeles",
       "state": "CA",
       "category": "probate",
-      "status": "queued"
+      "status": "drafted"
     },
     {
       "slug": "divorce-phoenix-az",
