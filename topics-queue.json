@@ -250,7 +250,7 @@
       "city": "Pittsburgh",
       "state": "PA",
       "category": "probate",
-      "status": "drafted"
+      "status": "queued"
     },
     {
       "slug": "tax-lien-sale-newark-nj",
