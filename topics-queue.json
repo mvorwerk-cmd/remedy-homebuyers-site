@@ -242,7 +242,7 @@
       "city": "St. Louis",
       "state": "MO",
       "category": "code-violation",
-      "status": "queued"
+      "status": "drafted"
     },
     {
       "slug": "inherited-house-pittsburgh-pa",
@@ -250,7 +250,7 @@
       "city": "Pittsburgh",
       "state": "PA",
       "category": "probate",
-      "status": "queued"
+      "status": "drafted"
     },
     {
       "slug": "tax-lien-sale-newark-nj",
